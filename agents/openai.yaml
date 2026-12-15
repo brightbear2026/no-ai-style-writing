@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文去 AI 化写作红线"
+  short_description: "十八条写作红线加门禁脚本，生成或审校中文内容时去掉 AI 腔"
+  default_prompt: "请使用 $no-ai-style-writing，先读十八条，再按我的要求写这段中文，写完跑门禁脚本并对照人工清单自查。"
