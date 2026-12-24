@@ -1,0 +1,66 @@
+{
+  "name": "dsh-no-ai-style-writing",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness bundle that registers the no-ai-style-writing skill: 18 Chinese writing red lines, a lint gate and a review checklist.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "skill",
+    "writing",
+    "chinese",
+    "editing",
+    "lint",
+    "ai-style"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "brightbear2026",
+    "url": "https://github.com/brightbear2026"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brightbear2026/no-ai-style-writing.git"
+  },
+  "homepage": "https://github.com/brightbear2026/no-ai-style-writing#readme",
+  "bugs": {
+    "url": "https://github.com/brightbear2026/no-ai-style-writing/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "exports": {
+    ".": "./index.mjs",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.mjs",
+    "cordis.patch.yml",
+    "dsh/",
+    "locale/",
+    "references/",
+    "scripts/",
+    "assets/",
+    "agents/",
+    "icon.svg",
+    "SKILL.md",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "tests/"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/plugin.test.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

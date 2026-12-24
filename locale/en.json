@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "No-AI-style Chinese writing",
+    "description": "Registers the no-ai-style-writing skill for drafting and editing Chinese in a plainer style: 18 writing red lines, a standard-library lint script for banned words and punctuation, and a human review checklist. Ask for writing or a review, for example \"use no-ai-style-writing to revise this draft\". The agent reads the 18 rules, runs the lint gate on the draft, then checks the context-dependent items by hand. Covers documents, reports, slides, papers, emails and copy. Adds one skill only, with no tools, commands or panels. The lint script needs Python 3.8 or newer and writes only the draft files you request."
+  }
+}

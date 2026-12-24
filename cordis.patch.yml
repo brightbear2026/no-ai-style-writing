@@ -1,0 +1,4 @@
+# DSH bundle patch: insert the no-ai-style-writing skill provider.
+- insert:
+    - id: dsh-no-ai-style-writing
+      name: 'dsh-no-ai-style-writing'
